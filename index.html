@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Space Shooter Enhanced</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header>
+      <h1>SPACE SHOOTER</h1>
+      <p>Move: ← → or A / D &nbsp; | &nbsp; Fire: Space &nbsp; | &nbsp; Pause: P</p>
+    </header>
+    <div class="toolbar">
+      <div class="stats" aria-live="polite"><span id="score">Score: 0</span><span id="health">Health: ♥ ♥ ♥</span><span id="level">Difficulty: 1</span></div>
+      <div class="buttons">
+        <button id="startButton" type="button">Start Game</button>
+        <button id="pauseButton" type="button" disabled>Pause</button>
+        <button id="muteButton" type="button" aria-pressed="false">Sound: On</button>
+      </div>
+    </div>
+    <div class="canvas-wrap">
+      <canvas id="game" width="960" height="540" aria-label="Space Shooter game area"></canvas>
+      <div id="overlay" class="overlay" aria-live="polite">
+        <h2 id="overlayTitle">READY FOR LAUNCH?</h2>
+        <p id="overlayText">Click Start Game to begin</p>
+      </div>
+    </div>
+    <p class="hint">Destroy enemy ships for 10 points. Avoid collisions. You have three health points. Restart starts a fresh game.</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
